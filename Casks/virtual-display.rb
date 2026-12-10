@@ -14,7 +14,7 @@ cask "virtual-display" do
 
   # 앱이 스스로 업데이트한다. brew upgrade 는 --greedy 일 때만 건드린다.
   auto_updates true
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "VirtualDisplay.app"
 
