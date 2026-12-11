@@ -1,6 +1,6 @@
 cask "virtual-display" do
-  version "1.0.20"
-  sha256 "6d01f1b5999c9370484f0c517611da17dcca1ce5764539b9841d0a2d170f9d82"
+  version "1.1.0"
+  sha256 "9f1ffc66ec4e6553bbfcba96c5cfa7c5f9901160cc6302fd5c4009b437d6f5d7"
 
   url "https://github.com/epww1502/virtual-display-releases/releases/download/v#{version}/VirtualDisplay-#{version}.zip"
   name "Virtual Display"
